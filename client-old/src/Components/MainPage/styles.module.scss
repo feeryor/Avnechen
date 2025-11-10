@@ -1,0 +1,233 @@
+.container {
+  display: flex;
+  direction: rtl;
+
+  .form {
+    display: flex;
+    flex-direction: column;
+    width: 70vw;
+    overflow-y: scroll;
+    height: 100vh;
+    .titleContainer {
+      position: -webkit-sticky;
+      position: sticky;
+      top: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-bottom: 1px solid #ccd7dd;
+      color: #083d58;
+      background: rgba(#fff, .7);
+      backdrop-filter: blur(5px);
+      z-index: 999;
+
+      .backButton {
+        position: absolute;
+        display: flex;
+        right: 2.4em;
+        top: 1.5em;
+        background-color: #4f91b3;
+        color: #fff;
+        align-items: center;
+        font-size: 1em;
+        padding: .5em 1em;
+        font-weight: bolder;
+        border: none;
+        border-radius: .2em;
+      }
+
+      h2 {
+        font-weight: bolder;
+        font-size: 2.6em;
+        padding: .43em;
+      }
+    }
+    .flexClassname {
+      flex: 1;
+    }
+    .description {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #2e5e75;
+      font-size: 1.1em;
+      h3 {
+        font-size: 1.5em;
+        color: #083d58;
+      }
+      .textContent {
+        width: 40%;
+        text-align: center;
+      }
+      h5 {
+        font-weight: normal;
+        color: #6b696a;
+        .blue {
+          font-weight: bold;
+          color: #4f91b3;
+        }
+      }
+    }
+    .deciseDetails {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      border-top: .5em solid #e9eef0;
+      padding-bottom: 1em;
+      h3 {
+        color: #083d58;
+      }
+      .detailsForm {
+        .title {
+          display: flex;
+          align-items: center;
+          margin-top: 1em;
+          h3 {
+            margin: 0;
+          }
+        }
+        h3 {
+          margin-bottom: 0;
+        }
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+        width: 40%;
+        .formInputs {
+          gap: 1em;
+          display: flex;
+          flex-wrap: wrap;
+        }
+        .sevenInputs {
+          width: 95%;
+        }
+      }
+    }
+  }
+
+  .obituaryContainer {
+    display: flex;
+    height: 100vh;
+    width: 30vw;
+    flex-direction: column;
+    font-family: AlmoniNeueD1, arial, tahoma;
+
+    .previewTitle {
+      display: flex;
+      width: 100%;
+      background-color: #083d58;
+      color: #fff;
+      justify-content: center;
+      align-items: center;
+      height: fit-content;
+    }
+
+    h3 {
+      font-size: 2em;
+      margin: .75em;
+    }
+
+    .obituaryPicker {
+      display: flex;
+      direction: rtl;
+      color: #083d58;
+      width: 100%;
+
+      .pickers {
+        display: flex;
+        border: 1px solid #ccd7dd;
+        padding: 0 2em;
+
+        width: 100%;
+
+        .toggleablePick {
+          display: flex;
+          align-items: center;
+          direction: rtl;
+
+          h5 {
+            font-weight: lighter;
+            margin: 2em 1em;
+          }
+
+          .toggle {
+            cursor: pointer;
+            user-select: none;
+            display: flex;
+            align-items: center;
+            border: 1px solid #083d58;
+            border-radius: 4px;
+            padding: .5em;
+            gap: .5em;
+          }
+        }
+      }
+    }
+
+    .obituaryDisplay {
+      display: flex;
+      border: 1px solid #ccd7dd;
+      border-top: none;
+      height: 100%;
+      width: 99.7%;
+
+      .display {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        align-items: center;
+        width: 100%;
+        margin: 2em;
+        border: 1em solid #000;
+        border-radius: 1em;
+        padding-bottom: 3em;
+        .name {
+          h3 {
+            margin-left: .3em;
+          }
+          display: flex;
+          align-items: baseline;
+        }
+        .hebrewDate {
+            font-weight: lighter;
+            font-size: 1.2em;
+        }
+        .dates {
+          flex: 1;
+          display: flex;
+          gap: .5em;
+          margin-top: 1em;
+          font-size: 1.3em;
+        }
+        .grieveWords {
+          padding: 0 1em;
+          text-align: center;
+          font-size: 1.25em;
+          margin: 1em 0;
+        }
+        .memorial {
+          text-align: center;
+          line-height: 1.6em;
+          padding-bottom: 2em;
+          h3 {
+            font-size: 1.25em;
+          }
+        }
+        .seven {
+          text-align: center;
+          line-height: 1.6em;
+          font-size: 1em;
+          h3 {
+            font-size: 1.25em;
+          }
+          .dates {
+            flex: 0;
+            margin-top: .25em;
+            font-size: 1em;
+            justify-content: center;
+          }
+        }
+      }
+    }
+  }
+}

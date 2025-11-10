@@ -1,0 +1,76 @@
+.disabled {
+  opacity: .4;
+  cursor: pointer !important;
+}
+.container {
+  display: flex;
+  align-items: center;
+  color: #5796b7;
+  position: relative;
+  direction: rtl;
+  i {
+    position: absolute;
+    right: -.8em;
+  }
+  .inputWrapper, .inputWrapperFocused, .inputWrapperWarning {
+    color: #083d58;
+    border-radius: 1em;
+    font-weight: lighter;
+    display: flex;
+    align-items: center;
+    position: relative;
+    border: 1px solid #ccd7dd;
+    cursor: text;
+    padding: 1.25em;
+    padding-right: 0;
+    direction: rtl;
+    flex: 1;
+
+    input {
+      height: 100%;
+      border: none;
+      font-size: 1em;
+      padding-right: 1em;
+      outline: none;
+      direction: rtl;
+      &:focus {
+        outline: none;
+      }
+      &::-webkit-calendar-picker-indicator {
+        position: absolute;
+        left: -1em;
+        margin-right: 1em;
+      }
+    }
+    input[type="date"], input[type="time"] {
+      margin-left: 1em;
+      text-align: right;
+    }
+    input[value=""]::-webkit-datetime-edit{color: transparent;}
+    input:focus::-webkit-datetime-edit{color: #000;}
+
+    .placeholder, .placeholderFocused {
+      position: absolute;
+      right: 1em;
+      top: 1.25em;
+      font-size: 1em;
+      background: none;
+      user-select: none;
+      transition: all .25s ease-in-out;
+    }
+
+    .placeholderFocused {
+      font-size: .5em;
+      right: 2em;
+      top: 1em;
+    }
+  }
+}
+
+.inputWrapperWarning {
+  border-color: red !important;
+}
+
+.inputWrapperFocused {
+  border-color: black !important;
+}
